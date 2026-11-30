@@ -1,0 +1,158 @@
+body {
+    background-color: #F3E5D8;;
+    margin: 0;
+}
+
+main {
+    background-color: #fff;
+    max-width: 650px;
+    width: 90%;
+    margin: 50px auto;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+img {
+    width: 100%;
+    border-radius: 20px;
+    display: block;
+}
+
+h1{
+    color: #0e0601 ;
+    font-weight: 700;
+    font-size: 32px;
+    font-family: YoungSerif, serif;
+    margin-bottom: 10px;
+}
+
+p#recipe-description {
+    color: #312e2c ;
+    font-family: 'Karla', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.preparation-time {
+    background-color: #fadeef;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.preparation-time h2 {
+    color: #7b284f;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: Arial, sans-serif;
+}
+
+.preparation-time li {
+   color: #312e2c;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 10px;
+}
+
+.ingredients h2 {
+    color: #8e2728;
+    font-size: 30px;
+    font-weight: 750;
+    font-family: YoungSerif, serif;
+
+}
+
+.ingredients li {
+   color: #312e2c;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 10px;
+}
+
+.ingredients li::marker {
+    color: #8e2728;
+}
+
+
+.instructions h2 {
+    color: #8e2728;
+    font-size: 30px;
+    font-weight: 750;
+    font-family: YoungSerif, serif;
+
+}
+
+.instructions li {
+    color: #13010a;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 10px;
+    padding-left: 20px;
+}
+
+.instructions li::marker {
+    color: #8e2728;
+}
+
+.instructions ol {
+    padding-left: 20px;
+}
+
+.ingredients {
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.instructions {
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.instructions li {
+    line-height: 1.5;      
+    margin-bottom: 13px; 
+    color: #312e2c;
+}
+
+.nutrition h2 {
+    color: #8e2728;
+    font-size: 24px;
+    font-weight: 750;
+    font-family: YoungSerif, serif;
+}
+
+.nutrition p {
+    color: #312e2c;
+    font-family: 'Karla', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.nutrition table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.nutrition tr {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.nutrition td,
+.nutrition th {
+    padding: 12px 20px;
+    text-align: left;
+}
+
+.nutrition th {
+    color: #312e2c;
+    font-weight: 700;
+    text-align: left;
+}
+
+.nutrition td {
+    color: #854632;
+    font-weight: 700;
+}
